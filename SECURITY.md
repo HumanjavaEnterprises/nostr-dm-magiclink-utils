@@ -1,30 +1,29 @@
-# Security Policy for nostr-dm-magiclink-utils
+# Security Policy
 
-## Supported Versions
+## Reporting a vulnerability
 
-We release patches for security vulnerabilities. Which versions are eligible for receiving such patches depends on the CVSS v3.0 Rating:
+Please report security problems privately. Do not open a public issue.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 1.x.x   | :white_check_mark: |
-| < 1.0   | :x:                |
+Use GitHub's private reporting: https://github.com/HumanjavaEnterprises/nostr-dm-magiclink-utils/security/advisories/new
 
-## Reporting a Vulnerability
+Please include what is affected, how to reproduce it, and the version you used.
 
-We take the security of nostr-dm-magiclink-utils seriously, especially given its role in authentication workflows. If you believe you have found a security vulnerability, please report it to us as described below.
+## What to expect
 
-**Please do not report security vulnerabilities through public GitHub issues.**
+- We acknowledge reports within **3 business days**.
+- We give an initial assessment within **7 business days**.
+- We agree a disclosure timeline with you before anything is made public, and credit you
+  if you wish once a fix is released.
 
-Instead, please report them via email to [INSERT SECURITY EMAIL]. You should receive a response within 48 hours. If for some reason you do not, please follow up via email to ensure we received your original message.
+## Supported versions
 
-Please include the requested information listed below to help us better understand the nature and scope of the possible issue:
+Security fixes go into the latest published version on npm. Please update before
+reporting.
 
-* Type of issue (e.g., token exposure, encryption weakness, key leakage, etc.)
-* Full paths of source file(s) related to the manifestation of the issue
-* The location of the affected source code (tag/branch/commit or direct URL)
-* Step-by-step instructions to reproduce the issue
-* Proof-of-concept or exploit code (if possible)
-* Impact of the issue, including how an attacker might exploit it
+| Version | Supported |
+|---|---|
+| 0.5.x | Yes |
+| Older | No, please update |
 
 ## Security Model
 
@@ -204,17 +203,3 @@ app.get('/auth/verify', async (req, res) => {
    - Sanitize error messages
    - Log securely
    - Mask sensitive data
-
-## Disclosure Policy
-
-Upon receipt of a security report, we will:
-
-1. Confirm the problem and determine affected versions
-2. Audit code for similar issues
-3. Prepare fixes for all supported versions
-4. Release security patches
-5. Notify affected users (if necessary)
-
-## Comments on this Policy
-
-If you have suggestions on how this process could be improved, please submit a pull request.
