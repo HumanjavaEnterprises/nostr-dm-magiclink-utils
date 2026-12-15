@@ -1,128 +1,60 @@
 # Contributing to nostr-dm-magiclink-utils
 
-First off, thank you for considering contributing to nostr-dm-magiclink-utils! It's people like you that make this package a great tool for the Nostr community.
+Thank you for considering a contribution.
 
 ## Code of Conduct
 
-This project and everyone participating in it is governed by our [Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code.
+Everyone taking part in this project is expected to follow the
+[Code of Conduct](CODE_OF_CONDUCT.md).
 
-## Development Process
+## Reporting security issues
 
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes following our commit message convention
-4. Push to your branch
-5. Open a Pull Request
+Never report a vulnerability in a public issue. Use a private advisory:
+https://github.com/HumanjavaEnterprises/nostr-dm-magiclink-utils/security/advisories/new
 
-### Commit Message Convention
+## Reporting bugs and suggesting features
 
-We follow semantic commit messages:
-- `feat:` - New features
-- `fix:` - Bug fixes
-- `docs:` - Documentation changes
-- `style:` - Code style changes (formatting, etc)
-- `refactor:` - Code changes that neither fix bugs nor add features
-- `perf:` - Performance improvements
-- `test:` - Test-related changes
-- `chore:` - Changes to build process or auxiliary tools
+Use the issue templates at
+https://github.com/HumanjavaEnterprises/nostr-dm-magiclink-utils/issues/new/choose and search the
+existing issues first. A good report includes a clear title, exact steps to
+reproduce, a minimal code example, what you expected and what happened, and your
+runtime and package version.
 
-Example: `feat: add support for custom relay prioritization`
+## Development setup
 
-### Development Setup
+Requirements: Node.js 24.24 or newer (`.nvmrc` pins 24).
 
-1. Clone your fork
-2. Install dependencies:
 ```bash
+git clone https://github.com/<your-username>/nostr-dm-magiclink-utils.git
+cd nostr-dm-magiclink-utils
+nvm use
 npm install
 ```
-3. Run tests:
-```bash
-npm test
-```
 
-### Type Safety
+## Before opening a pull request
 
-- All code must be written in TypeScript
-- Maintain 100% type safety
-- No use of `any` without explicit justification
-- Document complex types
+Run these and make sure they pass:
 
-### Testing Requirements
-
-1. Unit tests for all new functionality
-2. Integration tests for relay interactions
-3. Test coverage must not decrease
-4. Tests must pass in CI before merge
-
-### Code Style
-
-We use ESLint and Prettier. Before submitting:
 ```bash
 npm run lint
-npm run format
+npm test
+npm run build
 ```
 
-### Documentation
+## Pull requests
 
-For any changes, update:
-1. TSDoc comments for public APIs
-2. README.md if adding features
-3. Example code if relevant
-4. CHANGELOG.md following semver
+1. Fork the repo and branch from `main`.
+2. Keep each change focused, and add or update tests.
+3. Update README.md and CHANGELOG.md when behavior changes.
+4. Fill in the pull request template.
 
-### Security
+## Style
 
-- Review [SECURITY.md](SECURITY.md) before contributing
-- Never commit sensitive keys or credentials
-- Report security issues privately
-- Always sanitize user input
-- Follow secure coding practices
+- TypeScript, following the existing code style.
+- JSDoc on public APIs.
+- Prefer zero new runtime dependencies. This family uses its own Nostr libraries,
+  not `nostr-tools`.
 
-### Internationalization
+## License
 
-When adding or modifying messages:
-1. Update all language templates
-2. Maintain RTL support
-3. Follow i18n best practices
-4. Test with various locales
-
-## Pull Request Process
-
-1. Update documentation
-2. Add tests for new features
-3. Ensure CI passes
-4. Get review from maintainers
-5. Squash commits before merge
-
-### PR Title Format
-
-Follow the commit message convention, but with more detail:
-```
-feat(relay): add support for custom relay prioritization
-
-- Add RelayPriority interface
-- Implement priority queue for relay connections
-- Update documentation with examples
-```
-
-## Release Process
-
-1. Update CHANGELOG.md
-2. Update version in package.json
-3. Create GitHub release
-4. Publish to npm
-
-## Getting Help
-
-- Open an issue for bugs
-- Discussions for questions
-- Security issues: see [SECURITY.md](SECURITY.md)
-
-## Recognition
-
-Contributors will be:
-- Added to CONTRIBUTORS.md
-- Mentioned in release notes
-- Credited in documentation
-
-Thank you for contributing!
+By contributing, you agree that your contributions are licensed under the MIT License.
