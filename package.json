@@ -54,7 +54,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
-    "@types/node": "^26.1.1",
+    "@types/node": "^24.19.4",
     "@typescript-eslint/eslint-plugin": "^8.65.0",
     "@typescript-eslint/parser": "^8.65.0",
     "@vitest/coverage-v8": "^4.1.10",
@@ -83,6 +83,6 @@
     "rtl-support"
   ],
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=24.24.0"
   }
 }
